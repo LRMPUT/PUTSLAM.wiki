@@ -1,0 +1,5 @@
+Installation procedure:
+
+# Linux
+
+# Windows
