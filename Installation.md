@@ -1,16 +1,16 @@
 Installation procedure:
 
 # Linux
-1. install GCC (v4.6):
+* install GCC (v4.6):
 
-* `sudo apt-get install build-essential`
+ - `sudo apt-get install build-essential`
 
-2. Install OpencCV (v2.3)
+* Install OpencCV (v2.3)
 
-* `sudo apt-get install libcv2.3 libcvaux2.3 libhighgui2.3 python-opencv opencv-doc libcv-dev libcvaux-dev libhighgui-dev`
+ - `sudo apt-get install libcv2.3 libcvaux2.3 libhighgui2.3 python-opencv opencv-doc libcv-dev libcvaux-dev libhighgui-dev`
 
-3. Install cmake and cmake GUI (v2.8)
+* Install cmake and cmake GUI (v2.8)
 
-* `sudo apt-get install cmake cmake-qt-gui`
+ - `sudo apt-get install cmake cmake-qt-gui`
 
 # Windows
