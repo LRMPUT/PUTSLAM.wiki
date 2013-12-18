@@ -13,4 +13,8 @@ Installation procedure:
 
  - `sudo apt-get install cmake cmake-qt-gui`
 
+* Clone repository to your local folder
+
+ - git clone https://github.com/LRMPUT/PUTSLAM
+
 # Windows
