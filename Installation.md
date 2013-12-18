@@ -17,4 +17,6 @@ Installation procedure:
 
  - git clone https://github.com/LRMPUT/PUTSLAM
 
+* Run cmake or ccmake or cmake-gui, configure and generate Makefile (or project file for your favourite IDE)
+
 # Windows
