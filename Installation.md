@@ -5,8 +5,12 @@ Installation procedure:
 
 * `sudo apt-get install build-essential`
 
-2. install OpencCV (v2.3)
+2. Install OpencCV (v2.3)
 
-* `apt-get install libcv2.3 libcvaux2.3 libhighgui2.3 python-opencv opencv-doc libcv-dev libcvaux-dev libhighgui-dev`
+* `sudo apt-get install libcv2.3 libcvaux2.3 libhighgui2.3 python-opencv opencv-doc libcv-dev libcvaux-dev libhighgui-dev`
+
+3. Install cmake and cmake GUI (v2.8)
+
+* `sudo apt-get install cmake cmake-qt-gui`
 
 # Windows
