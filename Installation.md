@@ -4,9 +4,9 @@ The Ubuntu 14.04.1 can be download from <http://www.ubuntu.com/download/desktop>
 
 Before compiling the PUTSLAM it is necessary to install dependencies:
 
-### OpenCV installation (PUTSLAM supports versions up to 2.4.10)
+### OpenCV installation
 
-The OpenCV 2.4.10 can be download by executing each line:
+PUTSLAM supports versions up to 2.4.10. The OpenCV 2.4.10 can be download by executing each line:
 
 ```
 wget http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.10/opencv-2.4.10.zip/download
