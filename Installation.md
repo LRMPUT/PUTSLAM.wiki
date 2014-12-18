@@ -1,22 +1,52 @@
-Installation procedure:
+# Installation on Ubuntu 14.04.1 
 
-# Linux
-* install GCC (v4.6):
+The Ubuntu 14.04.1 can be download from <http://www.ubuntu.com/download/desktop>
 
- - `sudo apt-get install build-essential`
+Before compiling the PUTSLAM it is necessary to install dependencies:
 
-* Install OpencCV (v2.3)
+### OpenCV installation (PUTSLAM supports versions up to 2.4.10)
 
- - `sudo apt-get install libcv2.3 libcvaux2.3 libhighgui2.3 python-opencv opencv-doc libcv-dev libcvaux-dev libhighgui-dev`
+The OpenCV 2.4.10 can be download by executing each line:
 
-* Install cmake and cmake GUI (v2.8)
+```
+wget http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.10/opencv-2.4.10.zip/download
+unzip opencv-2.4.10 && cd opencv-2.4.10
+sudo apt-get install build-essential cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev
+mkdir build && cd build
+cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
+make -j
+sudo make install
+```
 
- - `sudo apt-get install cmake cmake-qt-gui`
+When needed the OpenCV library can be also build in Debug:
+```
+cmake -D CMAKE_BUILD_TYPE=Debug -D CMAKE_INSTALL_PREFIX=/usr/local ..
+make -j
+sudo make install
+```
 
-* Clone repository to your local folder
+### PCL installation
 
- - git clone https://github.com/LRMPUT/PUTSLAM
+```
+sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
+sudo apt-get update
+sudo apt-get install libpcl-all
+```
 
-* Run cmake or ccmake or cmake-gui, configure and generate Makefile (or project file for your favourite IDE)
+### PUTSLAM
 
-# Windows
+Install g2o dependencies:
+
+```
+sudo apt-get install libeigen3-dev libsuitesparse-dev libqt4-dev qt4-qmake libqglviewer-dev
+```
+
+Go to directory you want to put the PUTSLAM and then:
+```
+git clone https://github.com/LRMPUT/PUTSLAM.git
+cd PUTSLAM && mkdir build && cd build
+cmake ..
+make -j
+```
+
+As a results in path (...)/PUTSLAM/build/bin you should have multiple files starting with "Demo_..." presenting the use of PUTSLAM.
