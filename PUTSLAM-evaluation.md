@@ -6,6 +6,7 @@ The user "opus" at server in LRM can be used to evaluate the PUTSLAM.
 
 file: ~/.ssh/config
 
+```
 Host omega
         HostName omega.cie.put.poznan.pl
         User nowickim
@@ -15,3 +16,4 @@ Host lrmOpus
         Hostname 150.254.47.188
         User opus
         ProxyCommand ssh omega nc %h 22
+```
