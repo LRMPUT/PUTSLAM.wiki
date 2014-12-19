@@ -9,7 +9,7 @@ Before compiling the PUTSLAM it is necessary to install dependencies:
 PUTSLAM supports versions up to 2.4.10. The OpenCV 2.4.10 can be download by executing each line:
 
 ```
-wget http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.10/opencv-2.4.10.zip/download
+wget http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.10/opencv-2.4.10.zip
 unzip opencv-2.4.10 && cd opencv-2.4.10
 sudo apt-get install build-essential cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev
 mkdir build && cd build
