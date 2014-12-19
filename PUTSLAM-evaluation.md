@@ -17,3 +17,10 @@ Host lrmOpus
         User opus
         ProxyCommand ssh omega nc %h 22
 ```
+
+Logging without password:
+
+```
+ssh-keygen
+ssh-copy-id -i ~/.ssh/id_rsa.pub lrmOpus
+```
