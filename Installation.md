@@ -25,6 +25,11 @@ make -j
 sudo make install
 ```
 
+To cleanup it is possible to remove downloaded opencv-2.4.10.zip:
+```
+rm opencv-2.4.10.zip
+```
+
 ### PCL installation
 
 ```
