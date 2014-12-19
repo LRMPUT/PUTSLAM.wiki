@@ -43,7 +43,7 @@ sudo apt-get install libpcl-all
 Install g2o dependencies:
 
 ```
-sudo apt-get install libeigen3-dev libsuitesparse-dev libqt4-dev qt4-qmake libqglviewer-dev
+sudo apt-get install libeigen3-dev libqt4-dev qt4-qmake libqglviewer-dev
 ```
 
 Go to directory you want to put the PUTSLAM and then:
