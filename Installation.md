@@ -51,7 +51,7 @@ Go to directory you want to put the PUTSLAM and then:
 git clone https://github.com/LRMPUT/PUTSLAM.git
 cd PUTSLAM && mkdir build && cd build
 cmake ..
-make -j
+make -j$(nproc)
 ```
 
 As a results in path (...)/PUTSLAM/build/bin you should have multiple files starting with "Demo_..." presenting the use of PUTSLAM.
