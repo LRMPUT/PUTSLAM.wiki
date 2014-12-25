@@ -47,6 +47,18 @@ Install g2o dependencies:
 sudo apt-get install libeigen3-dev libsuitesparse-dev libqt4-dev qt4-qmake libqglviewer-dev
 ```
 
+Download g2o sources:
+
+```
+git clone https://github.com/RainerKuemmerle/g2o
+```
+
+Go to the directory with your g2o copy. Compile and install g2o:
+```
+cmake .
+sudo make install
+```
+
 Go to directory you want to put the PUTSLAM and then:
 ```
 git clone https://github.com/LRMPUT/PUTSLAM.git
