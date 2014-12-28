@@ -55,7 +55,8 @@ git clone https://github.com/RainerKuemmerle/g2o
 
 Go to the directory with your g2o copy. Compile and install g2o:
 ```
-cmake .
+cd g2o && cmake .
+make -j$(nproc)
 sudo make install
 ```
 
