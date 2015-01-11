@@ -9,6 +9,7 @@ For now:
 * Core dumped when closing in matching
 * Detection on BGR image
 * DBScan
+* Separate folder for Demo sources (?)
 
 IROS:
 * Adding features to graph
@@ -19,3 +20,4 @@ Later:
 * OpenCV
 * ROS
 * Dataset MiT
+* Visualization OpenGL
