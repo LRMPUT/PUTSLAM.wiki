@@ -9,7 +9,7 @@ For now:
 * Core dumped when closing in matching
 * Detection on BGR image
 * DBScan
-* Separate folder for Demo sources (?)
+* Separate folder for Demo sources (done)
 
 IROS:
 * Adding features to graph
