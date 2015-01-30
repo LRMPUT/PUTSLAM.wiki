@@ -9,6 +9,11 @@ For now:
 * Core dumped when closing in matching
 * Detection on BGR image
 * DBScan
+* removing features with depth > 6m
+* test solution using mean error in RANSAC
+* depthless features in optimization
+* octomap from ROS
+* Use some kind o adjusting mechanism in detection step
 * ~~Separate folder for Demo sources~~
 
 IROS:
