@@ -36,8 +36,9 @@ In result directory, you will find estimated trajectory and some error measureme
 Once the program finished go to "result" directory (cd result), inside the 'estimatedTrajectory' file should have been created. The obtained tracejtory is in the Freiburg format and therefore it is possible to use Freiburg tools to evaluate the obtained estimate (please change the paths accordingly to your Dataset location):
 
 ```python2 ../../../scripts/evaluate_ate.py /home/mn/Datasets/rgbd_dataset_freiburg1_desk/groundtruth.txt estimatedTrajectory --verbose --scale 1 --save_associations ate_association.res --plot ate.png > ate.res
-
-
+```
+and
+```
 python2 ../../../scripts/evaluate_rpe.py /home/mn/Datasets/rgbd_dataset_freiburg1_desk/groundtruth.txt estimatedTrajectory --verbose --delta_unit 'f' --fixed_delta --plot rpe.png > rpe.res
 ```
 
