@@ -15,6 +15,7 @@ For now:
 * octomap from ROS
 * Use some kind o adjusting mechanism in detection step
 * ~~Separate folder for Demo sources~~
+* Uncertainty model in RANSAC
 
 IROS:
 * Adding features to graph
