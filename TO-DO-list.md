@@ -16,6 +16,10 @@ For now:
 * Use some kind o adjusting mechanism in detection step
 * ~~Separate folder for Demo sources~~
 * Uncertainty model in RANSAC
+* RANSAC on reprojection error
+* Map historia dodać cech
+* Garbage collector in map
+* Cechy pobierane jedynie z póz bliskich euklidesowo/kątowo
 
 IROS:
 * Adding features to graph
