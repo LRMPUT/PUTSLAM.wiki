@@ -30,3 +30,9 @@ Later:
 * ROS
 * Dataset MiT
 * Visualization OpenGL
+
+KLT parameters used in SVO:
+* winSize = 30
+* maxIter = 30
+* eps = 0.001
+* maxLvl = 4
