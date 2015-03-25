@@ -1,15 +1,15 @@
 # TO DO!
 For now:
-* 3D point -> remove camera distortion every time (especially before depth usage)
-* Prepare program to use 2D features
-* Do the evaluation instruction
+* ~~3D point -> remove camera distortion every time (especially before depth usage)~~
+* ~~Prepare program to use 2D features~~
+* ~~Do the evaluation instruction~~
 * Kinect/Xtion/Pgrey -> initPose from file (right now everytime identity)
 * LDB as 3rd party
 * Detector parameters
 * Core dumped when closing in matching
 * Detection on BGR image
-* DBScan
-* removing features with depth > 6m
+* ~~DBScan~~
+* ~~removing features with depth > 6m~~
 * test solution using mean error in RANSAC
 * depthless features in optimization
 * octomap from ROS
@@ -20,10 +20,9 @@ For now:
 * Map historia dodać cech
 * Garbage collector in map
 * Cechy pobierane jedynie z póz bliskich euklidesowo/kątowo
-
-IROS:
-* Adding features to graph
-* Evaluation from estimated from graph
+* Usage of patches; incremental correction based on patches
+* What happens when VO is lost
+* ~~Main PUTSLAM class~~
 * Remove PCL dependency
 
 Later:
