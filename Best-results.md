@@ -2,6 +2,10 @@
 
 ## freiburg1/desk
 
+### Previous pose-based version:
+
+Tracking ORB + LC - RMSE ATE = 0.041955 m
+
 ### Before PSO:
 
 Tracking ORB - RMSE ATE = 0.081477 m [( link )](https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/beforePSO/freiburg1_desk_tracking.zip)
@@ -16,10 +20,15 @@ Matching SURF - RMSE ATE = 0.027328 m [( link )](https://dl.dropboxusercontent.c
 
 ## freiburg1/room
 
+### Previous pose-based version:
+
+Tracking ORB + LC - RMSE ATE = 0.128312 m
+
 ### After PSO
 
 Matching SURF - RMSE ATE = 0.133328 m [( link)]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/afterPSO/freiburg1_room_matching.zip)
+
 ## freiburg2/desk
 
 ### Before PSO:
@@ -31,6 +40,10 @@ Matching SURF - RMSE ATE = 0.072333 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/beforePSO/freiburg2_desk_matching.zip)
 
 ## freiburg3/long_household
+
+### Previous pose-based version:
+
+Tracking ORB + LC - RMSE ATE =  0.078807 m 
 
 ### Before PSO:
 
