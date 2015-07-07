@@ -28,7 +28,9 @@ Tracking ORB + LC - RMSE ATE = 0.304212 m
 
 ### Previous pose-based version:
 
-Tracking ORB + LC - RMSE ATE = 0.128312 m
+Tracking ORB + LC - RMSE ATE = 0.113353 m
+
+Matching SURF + LC - RMSE ATE = 0.103347 m
 
 ### After PSO
 
