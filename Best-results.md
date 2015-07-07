@@ -16,19 +16,26 @@ Matching SURF - RMSE ATE = 0.027328 m [( link )](https://dl.dropboxusercontent.c
 
 ## freiburg2/desk
 
+### Before PSO:
+
+Tracking ORB - RMSE ATE = 0.203727 m
+
+Matching SURF - RMSE ATE = 0.072333 m
+
 ## freiburg3/long_household
 
-### Kin1 vs Kin2
+Tracking ORB - RMSE ATE = 0.476196 m
+
+Matching SURF - RMSE ATE = 0.026266 m
+
+### Kin1 vs Kin2 -- VO comparison
 
 ## dataset2
 
-Kinect 1: Tracking ORB - RMSE ATE =
+Kinect 1: Tracking ORB - RMSE ATE = 0.706527 m
 
-Kinect 1: 
+Kinect 2: Tracking ORB - RMSE ATE = 0.429383 m
 
-Kinect 2: Tracking ORB - RMSE ATE =
-
-Kinect 2:
 
 ## dataset3
 
