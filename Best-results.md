@@ -39,6 +39,18 @@ Kinect 2: Tracking ORB - RMSE ATE = 0.429383 m
 
 ## dataset3
 
+Kinect 1: Tracking ORB - RMSE ATE = 0.759468 m
+
+Kinect 2: Tracking ORB - RMSE ATE = 0.542174 m
+
 ## dataset4
 
+Kinect 1: Tracking ORB - RMSE ATE = 1.089121 m
+
+Kinect 2: Tracking ORB - RMSE ATE = 0.649443 m
+
 ## dataset5
+
+Kinect 1: Tracking ORB - RMSE ATE = 1.105717 m
+
+Kinect 2: Tracking ORB - RMSE ATE = 0.410458 m
