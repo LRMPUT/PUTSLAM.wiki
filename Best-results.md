@@ -2,12 +2,15 @@ Best results obtained by PUTSLAM and our pose-based version of SLAM system (both
 
 Short links:
 * [TUM Freiburg dataset](#tum-freiburg-dataset)
-..1. [freiburg1/desk](#freiburg1desk)
-..2. [freiburg1/desk2](#freiburg1desk2)
-..3. [freiburg1/room](#freiburg1room)
-..4. [freiburg2/desk](#freiburg2desk)
-..5. [freiburg3/long_household](#freiburg3long_household)
+  1. [freiburg1/desk](#freiburg1desk)
+  2. [freiburg1/desk2](#freiburg1desk2)
+  3. [freiburg1/room](#freiburg1room)
+  4. [freiburg2/desk](#freiburg2desk)
+  5. [freiburg3/long_household](#freiburg3long_household)
 * [ICL NUIM dataset](#icl-nuim)
+  1. [living_room_0 (without noise)](#living_room_0-(without-noise))
+  2. [living_room_2 (without noise)](#living_room_2-(without-noise))
+  3. [office_kt0 (without noise)](#office_kt0-(without-noise))
 * [PUTDATA Kin1 vs Kin2](#putdata-kin1-vs-kin2)
 
 # TUM Freiburg dataset:
@@ -83,7 +86,7 @@ Matching SURF - RMSE ATE = 0.026266 m [( link )]
 
 # ICL NUIM
 
-## living_room_0 (Without noise)
+## living_room_0 (without noise)
 
 ### Pose-based
 
@@ -93,7 +96,7 @@ Tracking ORB + LC - RMSE ATE = 0.071547 m [( link )]
 Matching SURF + LC - RMSE ATE = 0.044866 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/poseBased/ICL_living_room_0_matchingLC.zip)
 
-## living_room_2 (Without noise)
+## living_room_2 (without noise)
 
 ### Pose-based
 
@@ -103,7 +106,7 @@ Tracking ORB + LC - RMSE ATE = 0.021015 m [( link )]
 Matching SURF + LC - RMSE ATE = 0.036091 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/poseBased/ICL_living_room_2_matchingLC.zip)
 
-## office_kt0 (Without noise)
+## office_kt0 (without noise)
 
 ### Pose-based
 
