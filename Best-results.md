@@ -2,7 +2,11 @@ Best results obtained by PUTSLAM and our pose-based version of SLAM system (both
 
 Short links:
 * [TUM Freiburg dataset](#tum-freiburg-dataset)
-..1. [freiburg1/desk](#freiburg1/desk)
+..1. [freiburg1/desk](#freiburg1desk)
+..2. [freiburg1/desk2](#freiburg1desk2)
+..3. [freiburg1/room](#freiburg1room)
+..4. [freiburg2/desk](#freiburg2desk)
+..5. [freiburg3/long_household](#freiburg3long_household)
 * [ICL NUIM dataset](#icl-nuim)
 * [PUTDATA Kin1 vs Kin2](#putdata-kin1-vs-kin2)
 
