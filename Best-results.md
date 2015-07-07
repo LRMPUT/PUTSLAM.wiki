@@ -1,7 +1,8 @@
-# Best results obtained by PUTSLAM and our pose-based version of SLAM system (both graph-based)
+Best results obtained by PUTSLAM and our pose-based version of SLAM system (both graph-based)
 
 Short links:
-[TUM Freiburg dataset](#tum-freiburg-dataset)
+* [TUM Freiburg dataset](#tum-freiburg-dataset)
+* [ICL NUIM dataset](#icl-nuim)
 
 # TUM Freiburg dataset:
 
@@ -68,7 +69,7 @@ Tracking ORB - RMSE ATE = 0.476196 m [( link )]
 Matching SURF - RMSE ATE = 0.026266 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/beforePSO/freiburg3_long_household_matching.zip)
 
-# ICL NUIM:
+# ICL NUIM
 
 ## living_room_0 (Without noise)
 
