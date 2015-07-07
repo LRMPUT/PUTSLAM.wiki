@@ -8,9 +8,9 @@ Short links:
   4. [freiburg2/desk](#freiburg2desk)
   5. [freiburg3/long_household](#freiburg3long_household)
 * [ICL NUIM dataset](#icl-nuim)
-  1. [living_room_0 (without noise)](#living_room_0-(without-noise))
-  2. [living_room_2 (without noise)](#living_room_2-(without-noise))
-  3. [office_kt0 (without noise)](#office_kt0-(without-noise))
+  1. [living_room_0 (without noise)](#living_room_0-without-noise)
+  2. [living_room_2 (without noise)](#living_room_2-without-noise)
+  3. [office_kt0 (without noise)](#office_kt0-without-noise)
 * [PUTDATA Kin1 vs Kin2](#putdata-kin1-vs-kin2)
 
 # TUM Freiburg dataset:
