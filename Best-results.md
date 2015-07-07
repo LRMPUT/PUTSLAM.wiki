@@ -18,6 +18,12 @@ Tracking ORB - RMSE ATE = 0.045953 m [( link )](https://dl.dropboxusercontent.co
 
 Matching SURF - RMSE ATE = 0.027328 m [( link )](https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/afterPSO/freiburg1_desk_matching.zip)
 
+## freiburg1/desk2
+
+### Previous pose-based version:
+
+Tracking ORB + LC - RMSE ATE = 0.304212 m
+
 ## freiburg1/room
 
 ### Previous pose-based version:
