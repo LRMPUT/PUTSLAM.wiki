@@ -3,6 +3,7 @@ Best results obtained by PUTSLAM and our pose-based version of SLAM system (both
 Short links:
 * [TUM Freiburg dataset](#tum-freiburg-dataset)
 * [ICL NUIM dataset](#icl-nuim)
+* [PUTDATA Kin1 vs Kin2](#putdata-kin1-vs-kin2)
 
 # TUM Freiburg dataset:
 
@@ -98,7 +99,7 @@ Matching ORB + LC - RMSE ATE = 0.015069 m
 
 
 
-# Kin1 vs Kin2 -- VO comparison:
+# PUTDATA Kin1 vs Kin2
 
 ## dataset2
 
