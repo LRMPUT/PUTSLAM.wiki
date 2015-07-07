@@ -73,6 +73,14 @@ Tracking ORB + LC - RMSE ATE = 0.071547 m
 
 Matching SURF + LC - RMSE ATE = 0.044866 m
 
+## living_room_2 (Without noise)
+
+### Previous pose-based version:
+
+Tracking ORB + LC - RMSE ATE = 0.021015 m
+
+Matching SURF + LC - RMSE ATE = 0.036091 m
+
 ## office_kt0 (Without noise)
 
 ### Previous pose-based version:
@@ -80,6 +88,8 @@ Matching SURF + LC - RMSE ATE = 0.044866 m
 Tracking ORB + LC - RMSE ATE = 0.020319 m
 
 Matching ORB + LC - RMSE ATE = 0.015069 m
+
+
 
 
 # Kin1 vs Kin2 -- VO comparison:
