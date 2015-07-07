@@ -12,6 +12,10 @@ Short links:
   2. [living_room_2 (without noise)](#living_room_2-without-noise)
   3. [office_kt0 (without noise)](#office_kt0-without-noise)
 * [PUTDATA Kin1 vs Kin2](#putdata-kin1-vs-kin2)
+  1. [dataset2](#dataset2)
+  2. [dataset3](#dataset3)
+  3. [dataset4](#dataset4)
+  4. [dataset5](#dataset5)
 
 # TUM Freiburg dataset:
 
