@@ -1,4 +1,4 @@
-# Best obtained results:
+# Kinect 1:
 
 ## freiburg1/desk
 
@@ -32,7 +32,7 @@ Tracking ORB - RMSE ATE = 0.476196 m [( link )]
 Matching SURF - RMSE ATE = 0.026266 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/beforePSO/freiburg3_long_household_matching.zip)
 
-### Kin1 vs Kin2 -- VO comparison
+# Kin1 vs Kin2 -- VO comparison:
 
 ## dataset2
 
