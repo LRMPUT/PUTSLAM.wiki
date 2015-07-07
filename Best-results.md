@@ -66,6 +66,8 @@ Matching SURF + LC - RMSE ATE = 0.103347 m [( link )]
 Matching SURF - RMSE ATE = 0.133328 m [( link)]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/afterPSO/freiburg1_room_matching.zip)
 
+Matching SURF - RMSE ATE = 0.155207 m
+
 ## freiburg2/desk
 
 ### Feature-based before PSO
