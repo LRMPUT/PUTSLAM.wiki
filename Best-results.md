@@ -1,4 +1,4 @@
-# Kinect 1:
+# TUM Freiburg dataset:
 
 ## freiburg1/desk
 
@@ -62,6 +62,17 @@ Tracking ORB - RMSE ATE = 0.476196 m [( link )]
 
 Matching SURF - RMSE ATE = 0.026266 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/beforePSO/freiburg3_long_household_matching.zip)
+
+# ICL NUIM:
+
+## living_room_0 (Without noise)
+
+### Previous pose-based version:
+
+Tracking ORB + LC - RMSE ATE = 0.071547 m
+
+Matching SURF + LC - RMSE ATE = 0.044866 m
+
 
 # Kin1 vs Kin2 -- VO comparison:
 
