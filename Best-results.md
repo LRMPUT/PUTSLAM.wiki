@@ -6,6 +6,8 @@
 
 Tracking ORB + LC - RMSE ATE = 0.041955 m
 
+Matching SURF + LC - RMSE ATE = 0.048943 m
+
 ### Before PSO:
 
 Tracking ORB - RMSE ATE = 0.081477 m [( link )](https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/beforePSO/freiburg1_desk_tracking.zip)
