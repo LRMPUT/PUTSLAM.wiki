@@ -26,6 +26,8 @@ Matching SURF - RMSE ATE = 0.072333 m [( link )]
 
 ## freiburg3/long_household
 
+### Before PSO:
+
 Tracking ORB - RMSE ATE = 0.476196 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/beforePSO/freiburg3_long_household_tracking.zip)
 
