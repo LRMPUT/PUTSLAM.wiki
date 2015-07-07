@@ -9,7 +9,7 @@ Short links:
 
 ## freiburg1/desk
 
-### Previous pose-based version:
+### Pose-based
 
 Tracking ORB + LC - RMSE ATE = 0.041955 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/poseBased/freiburg1_desk_trackingLC.zip)
@@ -17,13 +17,13 @@ Tracking ORB + LC - RMSE ATE = 0.041955 m [( link )]
 Matching SURF + LC - RMSE ATE = 0.048943 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/poseBased/freiburg1_desk_matchingLC.zip)
 
-### Before PSO:
+### Feature-based before PSO
 
 Tracking ORB - RMSE ATE = 0.081477 m [( link )](https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/beforePSO/freiburg1_desk_tracking.zip)
 
 Matching SURF - RMSE ATE = 0.140951 m [( link )](https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/beforePSO/freiburg1_desk_matching.zip)
 
-### After PSO:
+### Feature-based after PSO
 
 Tracking ORB - RMSE ATE = 0.045953 m [( link )](https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/afterPSO/freiburg1_desk_tracking.zip)
 
@@ -31,14 +31,14 @@ Matching SURF - RMSE ATE = 0.027328 m [( link )](https://dl.dropboxusercontent.c
 
 ## freiburg1/desk2
 
-### Previous pose-based version:
+### Pose-based
 
 Tracking ORB + LC - RMSE ATE = 0.304212 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/poseBased/freiburg1_desk2_trackingTC.zip)
 
 ## freiburg1/room
 
-### Previous pose-based version:
+### Pose-based
 
 Tracking ORB + LC - RMSE ATE = 0.113353 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/poseBased/freiburg1_room_trackingLC.zip)
@@ -46,14 +46,14 @@ Tracking ORB + LC - RMSE ATE = 0.113353 m [( link )]
 Matching SURF + LC - RMSE ATE = 0.103347 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/poseBased/freiburg1_room_matchingLC.zip)
 
-### After PSO
+### Feature-based after PSO
 
 Matching SURF - RMSE ATE = 0.133328 m [( link)]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/afterPSO/freiburg1_room_matching.zip)
 
 ## freiburg2/desk
 
-### Before PSO:
+### Feature-based before PSO
 
 Tracking ORB - RMSE ATE = 0.203727 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/beforePSO/freiburg2_desk_tracking.zip)
@@ -63,12 +63,12 @@ Matching SURF - RMSE ATE = 0.072333 m [( link )]
 
 ## freiburg3/long_household
 
-### Previous pose-based version:
+### Pose-based
 
 Tracking ORB + LC - RMSE ATE =  0.078807 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/poseBased/freiburg3_long_household_trackingLC.zip)
 
-### Before PSO:
+### Feature-based before PSO
 
 Tracking ORB - RMSE ATE = 0.476196 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/beforePSO/freiburg3_long_household_tracking.zip)
@@ -80,7 +80,7 @@ Matching SURF - RMSE ATE = 0.026266 m [( link )]
 
 ## living_room_0 (Without noise)
 
-### Previous pose-based version:
+### Pose-based
 
 Tracking ORB + LC - RMSE ATE = 0.071547 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/poseBased/ICL_living_room_0_trackingLC.zip)
@@ -90,7 +90,7 @@ Matching SURF + LC - RMSE ATE = 0.044866 m [( link )]
 
 ## living_room_2 (Without noise)
 
-### Previous pose-based version:
+### Pose-based
 
 Tracking ORB + LC - RMSE ATE = 0.021015 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/poseBased/ICL_living_room_2_trackingLC.zip)
@@ -100,7 +100,7 @@ Matching SURF + LC - RMSE ATE = 0.036091 m [( link )]
 
 ## office_kt0 (Without noise)
 
-### Previous pose-based version:
+### Pose-based
 
 Tracking ORB + LC - RMSE ATE = 0.020319 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/poseBased/ICL_office_kt0_trackingLC.zip)
