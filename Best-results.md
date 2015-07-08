@@ -79,6 +79,14 @@ Tracking ORB - RMSE ATE = 0.203727 m [( link )]
 Matching SURF - RMSE ATE = 0.072333 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/beforePSO/freiburg2_desk_matching.zip)
 
+### Feature-based after PSO
+
+Tracking ORB - RMSE ATE = 0.095443 m [( link )]
+(https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/afterPSO/freiburg2_desk_tracking.zip)
+
+Matching SURF - RMSE ATE = 0.067200 m [( link )]
+(https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/afterPSO/freiburg2_desk_matching.zip)
+
 ## freiburg3/long_household
 
 ### Pose-based
