@@ -69,11 +69,11 @@ Matching SURF + LC - RMSE ATE = 0.103347 m [( link )]
 
 ### Feature-based after PSO
 
+Tracking ORB - RMSE ATE = 0.155207 m [( link )]
+(https://dl.dropboxusercontent.com/u/2559505/opus/bestresults/afterPSO/freiburg1_room_tracking.zip)
+
 Matching SURF - RMSE ATE = 0.133328 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/afterPSO/freiburg1_room_matching.zip)
-
-Matching SURF - RMSE ATE = 0.155207 m [( link )]
-(https://dl.dropboxusercontent.com/u/2559505/opus/bestresults/afterPSO/freiburg1_room_tracking.zip)
 
 ## freiburg2/desk
 
