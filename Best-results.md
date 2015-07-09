@@ -105,6 +105,11 @@ Tracking ORB - RMSE ATE = 0.476196 m [( link )]
 Matching SURF - RMSE ATE = 0.026266 m [( link )]
 (https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/beforePSO/freiburg3_long_household_matching.zip)
 
+### Feature-based after PSO
+
+Tracking ORB - RMSE ATE = 0.057340 m [( link )]
+(https://dl.dropboxusercontent.com/u/2559505/OPUS/bestResults/afterPSO/freiburg3_long_household_tracking.zip)
+
 # ICL NUIM
 
 ## living_room_0 (without noise)
