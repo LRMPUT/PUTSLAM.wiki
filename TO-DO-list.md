@@ -17,19 +17,19 @@ For now:
 * ~~Separate folder for Demo sources~~
 * Uncertainty model in RANSAC
 * RANSAC on reprojection error
-* Map historia dodać cech
+* Map historia dodać cech???
 * Garbage collector in map
 * Cechy pobierane jedynie z póz bliskich euklidesowo/kątowo
 * Usage of patches; incremental correction based on patches
 * What happens when VO is lost
 * ~~Main PUTSLAM class~~
-* Remove PCL dependency
+* ~~Remove PCL dependency~~
 
 Later:
 * OpenCV
 * ROS
 * Dataset MiT
-* Visualization OpenGL
+* ~~Visualization OpenGL~~
 
 KLT parameters used in SVO:
 * winSize = 30
