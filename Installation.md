@@ -11,7 +11,7 @@ PUTSLAM supports versions up to 2.4.10. The OpenCV 2.4.10 can be download by exe
 ```
 wget http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.10/opencv-2.4.10.zip
 unzip opencv-2.4.10 && cd opencv-2.4.10
-sudo apt-get install build-essential cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev
+sudo apt-get install build-essential cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev 
 mkdir build && cd build
 cmake -D CMAKE_BUILD_TYPE=Debug -D CMAKE_INSTALL_PREFIX=/usr/local ..
 make -j$(nproc)
@@ -37,6 +37,20 @@ rm opencv-2.4.10.zip
 sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
 sudo apt-get update
 sudo apt-get install libpcl-all
+```
+
+### OCTOMAP installation
+
+Go to any directory you prefer and then:
+
+```
+git clone git://github.com/OctoMap/octomap.git
+cd octomap
+mkdir build
+cd build
+cmake ..
+make -j$(nproc)
+sudo make install
 ```
 
 ### PUTSLAM
