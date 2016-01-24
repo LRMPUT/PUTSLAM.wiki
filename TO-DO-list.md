@@ -33,11 +33,12 @@ Sprint till May:
 * project features on an image that is a little bit bigger
 * garbage collector
 * keyframe -> removing unnecessary measurements -> so called policemen :)
-* Draw map.size() vs frame no.
-* Delay VO to have optimized graph
+* Draw map.size() vs frame no. (M.Nowicki)
+* Delay VO to have optimized graph (M.Nowicki)
 * getVisibleFeatures - smarter!
-* Loop Closure
-* backend cleaning
+* Loop Closure (M.Nowicki)
+* backend cleaning (M.Nowicki)
+* MiT stata (M.Nowicki)
 
 Later:
 * OpenCV
