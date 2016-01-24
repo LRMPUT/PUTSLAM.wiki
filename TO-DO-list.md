@@ -39,6 +39,8 @@ Sprint till May:
 * Loop Closure (M.Nowicki)
 * backend cleaning (M.Nowicki)
 * MiT stata (M.Nowicki)
+* optimization on reprojection error
+* separate parameters for Tracking and LC
 
 Later:
 * OpenCV
