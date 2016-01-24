@@ -12,10 +12,10 @@ For now:
 * ~~removing features with depth > 6m~~
 * test solution using mean error in RANSAC
 * depthless features in optimization
-* octomap from ROS
+* ~~octomap from ROS~~
 * ~~Use some kind o adjusting mechanism in detection step~~
 * ~~Separate folder for Demo sources~~
-* Uncertainty model in RANSAC
+* ~~Uncertainty model in RANSAC~~
 * ~~RANSAC on reprojection error~~
 * ~~Garbage collector in map~~
 * Cechy pobierane jedynie z póz bliskich euklidesowo/kątowo
@@ -23,6 +23,21 @@ For now:
 * What happens when VO is lost
 * ~~Main PUTSLAM class~~
 * ~~Remove PCL dependency~~
+
+Sprint till May:
+* new ORB implementation based on ORBSLAM
+* Umeyama vs g2o
+* Motion model
+* Point of view threshold -> more than 17,2 deg
+* features from map (What does two thresholds in ORBSLAM do?)
+* project features on an image that is a little bit bigger
+* garbage collector
+* keyframe -> removing unnecessary measurements -> so called policemen :)
+* Draw map.size() vs frame no.
+* Delay VO to have optimized graph
+* getVisibleFeatures - smarter!
+* Loop Closure
+* backend cleaning
 
 Later:
 * OpenCV
