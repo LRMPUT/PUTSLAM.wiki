@@ -20,7 +20,8 @@ sudo make install
 
 When needed the OpenCV library can be also build in Release:
 ```
-cd .. && mkdir Release && cd Release
+cd ..
+mkdir Release && cd Release
 cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
 make -j$(nproc)
 sudo make install
@@ -30,6 +31,7 @@ To cleanup it is possible to remove downloaded opencv-2.4.10.zip:
 ```
 rm opencv-2.4.10.zip
 ```
+Note: If you are building OpenCV with _viz_ module, use libvtk5-dev, because current version of PCL requires this version.
 
 ### PCL installation
 
@@ -46,14 +48,13 @@ Go to any directory you prefer and then:
 ```
 git clone git://github.com/OctoMap/octomap.git
 cd octomap
-mkdir build
-cd build
+mkdir build && cd build
 cmake ..
 make -j$(nproc)
 sudo make install
 ```
 
-### PUTSLAM
+### g2o
 
 Install g2o dependencies:
 
@@ -69,15 +70,24 @@ git clone https://github.com/RainerKuemmerle/g2o
 
 Go to the directory with your g2o copy. Compile and install g2o:
 ```
-cd g2o && cmake .
+cd g2o
+mkdir build && cd build
+cmake ..
 make -j$(nproc)
 sudo make install
+```
+### PUTSLAM
+
+Before launching any executable run the following command to cache the most recent shared libraries installed.
+```
+sudo ldconfig -v
 ```
 
 Go to directory you want to put the PUTSLAM and then:
 ```
 git clone https://github.com/LRMPUT/PUTSLAM.git
-cd PUTSLAM && mkdir build && cd build
+cd PUTSLAM
+mkdir build && cd build
 cmake ..
 make -j$(nproc)
 ```
