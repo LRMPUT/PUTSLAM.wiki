@@ -92,4 +92,4 @@ cmake ..
 make -j$(nproc)
 ```
 
-As a results in path (...)/PUTSLAM/build/bin you should have multiple files starting with "Demo_..." presenting the use of PUTSLAM.
+As a results in path (...)/PUTSLAM/build/bin you should have multiple files starting with "demo..." presenting the use of PUTSLAM.
