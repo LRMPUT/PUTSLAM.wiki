@@ -4,34 +4,7 @@ The Ubuntu 14.04.1 can be download from <http://www.ubuntu.com/download/desktop>
 
 Before compiling the PUTSLAM it is necessary to install dependencies:
 
-### OpenCV installation
-
-PUTSLAM supports versions up to 2.4.10. The OpenCV 2.4.10 can be download by executing each line:
-
-```
-wget http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.10/opencv-2.4.10.zip
-unzip opencv-2.4.10 && cd opencv-2.4.10
-sudo apt-get install build-essential cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev 
-mkdir build && cd build
-cmake -D CMAKE_BUILD_TYPE=Debug -D CMAKE_INSTALL_PREFIX=/usr/local ..
-make -j$(nproc)
-sudo make install
-```
-
-When needed the OpenCV library can be also build in Release:
-```
-cd ..
-mkdir Release && cd Release
-cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
-make -j$(nproc)
-sudo make install
-```
-
-To cleanup it is possible to remove downloaded opencv-2.4.10.zip:
-```
-rm opencv-2.4.10.zip
-```
-### OpenCV 3.1
+### OpenCV Installation 3.1
 
 PUTSLAM supports OpenCV versions 3.x. OpenCV has to be compiled with extra modules package, that contains non-free features, such as SURF or SIFT descriptors. To do that, execute following commands:
 
@@ -122,3 +95,35 @@ make -j$(nproc)
 ```
 
 As a results in path (...)/PUTSLAM/build/bin you should have multiple files starting with "demo..." presenting the use of PUTSLAM.
+
+
+***
+Depreciated
+
+### OpenCV installation
+
+PUTSLAM supports versions up to 2.4.10. The OpenCV 2.4.10 can be download by executing each line:
+
+```
+wget http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.10/opencv-2.4.10.zip
+unzip opencv-2.4.10 && cd opencv-2.4.10
+sudo apt-get install build-essential cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev 
+mkdir build && cd build
+cmake -D CMAKE_BUILD_TYPE=Debug -D CMAKE_INSTALL_PREFIX=/usr/local ..
+make -j$(nproc)
+sudo make install
+```
+
+When needed the OpenCV library can be also build in Release:
+```
+cd ..
+mkdir Release && cd Release
+cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
+make -j$(nproc)
+sudo make install
+```
+
+To cleanup it is possible to remove downloaded opencv-2.4.10.zip:
+```
+rm opencv-2.4.10.zip
+```
