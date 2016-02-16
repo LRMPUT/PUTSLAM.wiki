@@ -4,7 +4,7 @@ The Ubuntu 14.04.1 can be download from <http://www.ubuntu.com/download/desktop>
 
 Before compiling the PUTSLAM it is necessary to install dependencies:
 
-### OpenCV Installation 3.1
+### OpenCV Installation
 
 PUTSLAM supports OpenCV versions 3.x. OpenCV has to be compiled with extra modules package, that contains non-free features, such as SURF or SIFT descriptors. To do that, execute following commands:
 
