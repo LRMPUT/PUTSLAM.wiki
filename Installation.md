@@ -83,7 +83,7 @@ sudo make install
 To compile PUTSLAM, you need to install the boost library:
 
 ```
-sudo apt-get install libboost-system-dev 
+sudo apt-get install libboost-all-dev 
 ```
 
 Before launching any executable run the following command to cache the most recent shared libraries installed.
