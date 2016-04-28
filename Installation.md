@@ -95,41 +95,9 @@ Go to directory you want to put the PUTSLAM and then:
 ```
 git clone https://github.com/LRMPUT/PUTSLAM.git
 cd PUTSLAM
-mkdir build && cd build
-cmake ..
-make -j$(nproc)
+bash build.sh
 ```
 
 As a results in path (...)/PUTSLAM/build/bin you should have multiple files starting with "demo..." presenting the use of PUTSLAM.
 
-
-***
-Depreciated
-
-### OpenCV installation
-
-PUTSLAM supports versions up to 2.4.10. The OpenCV 2.4.10 can be download by executing each line:
-
-```
-wget http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.10/opencv-2.4.10.zip
-unzip opencv-2.4.10 && cd opencv-2.4.10
-sudo apt-get install build-essential cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev 
-mkdir build && cd build
-cmake -D CMAKE_BUILD_TYPE=Debug -D CMAKE_INSTALL_PREFIX=/usr/local ..
-make -j$(nproc)
-sudo make install
-```
-
-When needed the OpenCV library can be also build in Release:
-```
-cd ..
-mkdir Release && cd Release
-cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
-make -j$(nproc)
-sudo make install
-```
-
-To cleanup it is possible to remove downloaded opencv-2.4.10.zip:
-```
-rm opencv-2.4.10.zip
-```
+Attention! The bash build.sh script compiles automatically the modified version of g2o, installs the mentioned version in the system, downloads the Fabmap files and builds PUTSLAM.
