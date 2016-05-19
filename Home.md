@@ -4,6 +4,7 @@
 * [Dataset preparation](https://github.com/LRMPUT/PUTSLAM/wiki/Dataset-preparation)
 * [Running PUTSLAM on datasets](https://github.com/LRMPUT/PUTSLAM/wiki/Running-PUTSLAM-on-datasets)
 * [Evaluating PUTSLAM](https://github.com/LRMPUT/PUTSLAM/wiki/PUTSLAM-evaluation)
+* [Profiling](https://github.com/LRMPUT/PUTSLAM/wiki/Profiling)
 * [TO DO list](https://github.com/LRMPUT/PUTSLAM/wiki/TO-DO-list)
 
 
