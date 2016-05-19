@@ -27,7 +27,7 @@ valgrind --tool=cachegrind ./demoMatching
 ```
 The program will run slowly and, at the end, the file _callgrind.out.PID_ will be created (where _PID_ is the PID of the process that was executed). The file contains informations about the application's run.
 
-To visualize results run (substitute PID a correct number):
+To visualize results run (substitute PID with a correct number):
 ```
 kcachegrind callgrind.out.PID
 ```
