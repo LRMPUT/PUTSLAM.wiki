@@ -33,17 +33,32 @@ To cleanup it is possible to remove downloaded opencv-3.1.0.zip:
 rm opencv-3.1.0.zip
 ```
 
-Note: If you are building OpenCV with _viz_ module, use libvtk5-dev, because current version of PCL requires this version.
+### PUTSLAM
 
-### PCL installation
+To compile PUTSLAM, you need to install the boost library:
 
 ```
-sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
-sudo apt-get update
-sudo apt-get install libpcl-all
+sudo apt-get install libboost-all-dev libeigen3-dev libsuitesparse-dev libqt4-dev qt4-qmake libqglviewer-dev freeglut3-dev
 ```
 
-### OCTOMAP installation
+Before launching any executable run the following command to cache the most recent shared libraries installed.
+```
+sudo ldconfig -v
+```
+
+Go to directory you want to put the PUTSLAM and then:
+```
+git clone https://github.com/LRMPUT/PUTSLAM.git
+cd PUTSLAM
+bash build.sh
+```
+
+As a results in path (...)/PUTSLAM/build/bin you should have multiple files starting with "demo..." presenting the use of PUTSLAM.
+
+Attention! The bash build.sh script compiles automatically the modified version of g2o, installs the mentioned version in the system, downloads the Fabmap files and builds PUTSLAM.
+
+
+### OCTOMAP installation - optional
 
 Go to any directory you prefer and then:
 
@@ -56,7 +71,7 @@ make -j$(nproc)
 sudo make install
 ```
 
-### g2o
+### g2o - now 3rd party
 
 Install g2o dependencies:
 
@@ -78,26 +93,13 @@ cmake ..
 make -j$(nproc)
 sudo make install
 ```
-### PUTSLAM
 
-To compile PUTSLAM, you need to install the boost library:
+### PCL installation - not needed anymore
 
 ```
-sudo apt-get install libboost-all-dev 
+sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
+sudo apt-get update
+sudo apt-get install libpcl-all
 ```
 
-Before launching any executable run the following command to cache the most recent shared libraries installed.
-```
-sudo ldconfig -v
-```
-
-Go to directory you want to put the PUTSLAM and then:
-```
-git clone https://github.com/LRMPUT/PUTSLAM.git
-cd PUTSLAM
-bash build.sh
-```
-
-As a results in path (...)/PUTSLAM/build/bin you should have multiple files starting with "demo..." presenting the use of PUTSLAM.
-
-Attention! The bash build.sh script compiles automatically the modified version of g2o, installs the mentioned version in the system, downloads the Fabmap files and builds PUTSLAM.
+Note: If you are building OpenCV with _viz_ module, use libvtk5-dev, because current version of PCL requires this version.
