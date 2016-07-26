@@ -16,7 +16,7 @@ Optionally if you want to work with RVIZ package for visualization:
 `sudo apt-get install ros-kinetic-openni-camera`
 
 ## PUTSLAM compilation
-Compilation process is the same as it is in [installation without ROS](https://github.com/LRMPUT/PUTSLAM/wiki/Installation#installation-on-ubuntu-14041). Just two things must be done right before running cmake. In CMakeList.txt file find and set ON "Build with ROS" option:
+Compilation process is the same as it is in [installation without ROS](https://github.com/LRMPUT/PUTSLAM/wiki/Installation#installation-on-ubuntu-14041). Just two things must be done right before running bash build.sh command. In CMakeList.txt file find and set ON "Build with ROS" option:
 
 `option(BUILD_ROS "Build with ROS" ON)`
 
