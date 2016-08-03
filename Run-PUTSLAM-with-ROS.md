@@ -26,7 +26,7 @@ And in terminal type:
 
 It is very convenient to add this line to your .bashrc file:
 
-`echo ”export ROS PACKAGE PATH=${ROS PACKAGE PATH}:/home/<user_dir>/PUTSLAM”>> ̃/.bashrc`
+`echo "export ROS_PACKAGE_PATH=${ROS_PACKAGE_PATH}:/home/<user_dir>/PUTSLAM">> ̃/.bashrc`
 
 ## Running PUTSLAM
 
