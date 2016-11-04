@@ -12,8 +12,7 @@ PUTSLAM supports OpenCV versions 3.x. OpenCV has to be compiled with extra modul
 sudo apt-get install build-essential cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev 
 git clone https://github.com/Itseez/opencv_contrib.git
 git clone https://github.com/opencv/opencv.git
-// deprecated: wget https://sourceforge.net/projects/opencvlibrary/files/opencv-unix/3.1.0/opencv-3.1.0.zip
-unzip opencv-3.1.0.zip && cd opencv-3.1.0
+cd opencv
 mkdir build && cd build
 cmake -D CMAKE_BUILD_TYPE=Debug -D CMAKE_INSTALL_PREFIX=/usr/local -D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib/modules ..
 make -j$(nproc)
@@ -27,11 +26,6 @@ mkdir Release && cd Release
 cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local -D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib/modules ..
 make -j$(nproc)
 sudo make install
-```
-
-To cleanup it is possible to remove downloaded opencv-3.1.0.zip:
-```
-rm opencv-3.1.0.zip
 ```
 
 ### PUTSLAM
@@ -95,12 +89,3 @@ make -j$(nproc)
 sudo make install
 ```
 
-### PCL installation - not needed anymore
-
-```
-sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
-sudo apt-get update
-sudo apt-get install libpcl-all
-```
-
-Note: If you are building OpenCV with _viz_ module, use libvtk5-dev, because current version of PCL requires this version.
