@@ -77,7 +77,7 @@ sudo apt-get install libeigen3-dev libsuitesparse-dev libqt4-dev qt4-qmake libqg
 Download g2o sources:
 
 ```
-git clone https://github.com/LRMPUT/PUTSLAM/tree/master/3rdParty/g2o
+git clone https://github.com/LRMPUT/PUTSLAM/tree/master/3rdParty/g2o.git
 ```
 
 Go to the directory with your g2o copy. Compile and install g2o:
