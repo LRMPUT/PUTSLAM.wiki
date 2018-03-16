@@ -23,7 +23,7 @@ Compile the PUTSLAM with a command executed in the main directory:
 
 To run the application and gather a profiling information, go to _build/bin_ directory and execute:
 ```
-valgrind --tool=cachegrind ./demoMatching
+valgrind --tool=callgrind ./demoMatching
 ```
 The program will run slowly and, at the end, the file _callgrind.out.PID_ will be created (where _PID_ is the PID of the process that was executed). The file contains informations about the application's run.
 
